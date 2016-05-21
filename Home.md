@@ -5,15 +5,19 @@ This tutorial is mainly for my students to quickly learn how to use latex to wri
 
 ### How to use it
 Compile the paper to create a PDF file
+
     make
 
 Clean temporary files and re-generate the PDF
+    
     make clean; make
 
-Basic tips
-* * * Edit the main text of the paper is in *.tex files. We usually use one tex file for each section in the paper. This makes it easy for multiple people to edit the paper together and avoid conflicts in version control (e.g., github, svn)
-* * * We often use svn or github for version control. Please only check in the tex, bib, figures and style files. Do not check in any temporary files (e.g., *.dvi *.aux *.ps *~ *.log *.lot *.lof *.toc *.blg *.bbl *.pdf) because they will always create conflicts no matter which section you edit. 
-* * * Edit the references in the *.bib files. For each entry, only keep the author list, conference name, paper title and year of publication.  
+### Basic tips
+* Edit the main text of the paper is in *.tex files. 
+* Use one tex file for each section in the paper. This makes it easy for multiple people to edit the paper together
+* Edit the references in the *.bib files. For each entry, only keep the author list, conference name, paper title and year of publication.  
+* We use svn or github for version control. Do not check in any temporary files (*.dvi *.aux *.ps *~ *.log *.lot *.lof *.toc *.blg *.bbl *.pdf) because they will always create conflicts.
+ 
 
 
 
